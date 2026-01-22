@@ -33,4 +33,4 @@ Técnicas para unir informações dispersas em diferentes tabelas:
 Como Executar
 	1. Certifique-se de ter acesso ao SAS Studio ou SAS University Edition.
 	2. Importe os arquivos .sas disponíveis neste repositório.
-Carregue as bases de dados de exemplo fornecidas na pasta /data.<img width="892" height="1460" alt="image" src="https://github.com/user-attachments/assets/fd993428-7d74-41c7-a886-5187e4906bfd" />
+
