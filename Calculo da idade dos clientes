@@ -1,0 +1,138 @@
+*ANÁLISE DAS CARACTERÍSTICAS DO CLIENTES
+Qual perfil de idade dos clientes?
+Estimativa e caracteríticas das pessoas que alugam games com a empresa;
+
+* 1) Fazer a declaração da biblioteca;
+LIBNAME alura "/home/u64421382/AluraPlay";
+
+* DICA! 
+Como fazer um arquivo auto executável para, sempre que iniciar uma sessão no SAS, ser declarada a biblioteca automaticamente?
+- Copiar o código acima de declaração e clicar no botão More Aplication Options, na barra de menu superior.
+- Clicar em Edit Autoexec File.
+- Colar o código de declaração e clicar em Run para testar, depois Save;
+
+*Relembrando o conteúdo da base de clientes: CEP, email, estado civil, nascimento, nome, sexo e telefone;
+PROC CONTENTS data=alura.cadastro_cliente_v2; RUN;
+
+*Podemos também dar uma olhada na base clientes com o código abaixo:;
+PROC PRINT data=alura.cadastro_cliente_v2;RUN;
+
+*Verifica-se que a data de nascimento dos clientes está como Char, ou seja, texto. 
+Para cálculo da idade, precisamos trasnformar esses valores em número.
+Verifica-se tbm que a data está descrita em YYYY-MM-DD.
+Por padrão, o SAS utiliza YYMMDD. Para o SAS entender, utiliza-se YYMMDD10. - significa que a data possui 10 caracteres na base contando com os hífens. Ex: 1988-10-25.
+Para transforma char em número, usa-se o DATA para criar uma variável chamada data_nascimento;
+
+DATA cad_cli_idade;
+set alura.cadastro_cliente_v2;
+data_nascimento = input(nascimento, YYMMDD10.);
+FORMAT data_nascimento YYMMDD10.;
+PROC PRINT data=cad_cli_idade;RUN;
+
+* O SAS convencionou a armazenar o número de dias que se passaram desde 1 de janeiro de 1960.
+Ex: Uma pessoa que nasceu em 1991: 1960 até 1991 são 11387 dias. Por isso, o SAS apresenta esse nr. 11387. Se dividir por 365 dias isso resultará em 31 anos.;
+Obs.: Lembrar que 01/01/1960 recebe valor 0, assim o dia 02/01/1960 possui o valor 1, e assim por diante;
+
+*Mudando o formato usando o comando Format;
+FORMAT data_nascimento YYMMDD10.;
+
+*Podemos também deixar no formato que estamos acostumados: DDMMYY.
+Se quiser trocar a barra da data DD/MM/YY pelo traço é só colocar mais um D de Dash (traço em inglês);
+DATA cad_cli_idade;
+set alura.cadastro_cliente_v2;
+data_nascimento = input(nascimento, YYMMDD10.);
+FORMAT data_nascimento DDMMYYD10.;
+PROC PRINT data=cad_cli_idade;RUN;
+
+*Outros formatos de datas interessantes:
+- date9.: 06MAR1991
+- YYMM.: 1991M03 - usa separador M para avisar que é mês
+- YYMMN.: 199103 - sem separador;
+
+*Para calcularmos uma idade também é necessário criar a data de hoje.
+Criando variável hoje -- hoje = today();
+
+DATA cad_cli_idade;
+set alura.cadastro_cliente_v2;
+data_nascimento = input(nascimento, YYMMDD10.);
+hoje = today();
+FORMAT data_nascimento DDMMYYD10.;
+PROC PRINT data=cad_cli_idade;RUN;
+
+* Não adianta usar a data de hoje, porque o "hoje" é irrelevante, certo?
+Se eu rodar esse código hoje, vou ter um resultado. Se eu rodar amanhã, será outro resultado.
+Então, devemos colocar uma data de referência fixa para efeito de estudo - que tal 01/12/2017?
+Não é necessário fazer conta, o SAS possui funções prontas para criar datas pré-determinadas. Veja:
+hoje = mdy(12,1,2017)
+Lembre-se de ajustar o formato com o FORMAT hoje DDMMYYD10. ;
+
+DATA cad_cli_idade;
+set alura.cadastro_cliente_v2;
+data_nascimento = input(nascimento, YYMMDD10.);
+hoje = mdy(12,1,2017);
+FORMAT data_nascimento DDMMYYD10. hoje DDMMYYD10. ;
+PROC PRINT data=cad_cli_idade;RUN;
+
+*Cálculo da idade - criar váriável idade:
+idade = (hoje-data_nascimento) - o resultado será em dias.
+Se dividirmos por 365 dias, resultará em anos:
+idade = ((hoje-data_nascimento)/365) - ixi, a divisão retornou em número quebrados, eu quero somente nr. inteiro:
+idade = int((hoje-data_nascimento)/365);
+
+DATA cad_cli_idade;
+set alura.cadastro_cliente_v2;
+data_nascimento = input(nascimento, YYMMDD10.);
+hoje = mdy(12,1,2017);
+idade = int((hoje-data_nascimento)/365);
+FORMAT data_nascimento DDMMYYD10. hoje DDMMYYD10. ;
+PROC PRINT data=cad_cli_idade;RUN;
+
+*Será que essa é a melhor forma? E se for ano bissexto? Fica aí a questão.
+Não precisa fazer isso. O SAS já tem função para cálculo de intervalo de tempos:
+idade - intck ('intervalo entre as datas', inicio da data, periodo final)
+idade = intck ('YEAR', data_nascimento, hoje);
+
+DATA cad_cli_idade;
+set alura.cadastro_cliente_v2;
+data_nascimento = input(nascimento, YYMMDD10.);
+hoje = mdy(12,1,2017);
+idade = intck ('YEAR', data_nascimento, hoje);
+FORMAT data_nascimento DDMMYYD10. hoje DDMMYYD10. ;
+PROC PRINT data=cad_cli_idade;RUN;
+
+*Detalhe importante do INTCK: tem duas formas de contagem de tempo - Inclusivo e Contínuo.
+Inclusivo - mede a passagem do tempo, por exemplo entre 31/12/2017 e 01/01/2018, ele vai considerar que passou 1 ano.
+Contínuo - mede continuamente a passagem do tempo, por exemplo entre 31/12/2017 e 01/01/2018 = 1 dia.
+Portanto, o que queremos nesse caso é uma contagem de tempo contínua. Para isso:
+idade = intck ('YEAR', data_nascimento, hoje, 'c');
+
+DATA cad_cli_idade;
+set alura.cadastro_cliente_v2;
+data_nascimento = input(nascimento, YYMMDD10.);
+hoje = mdy(12,1,2017);
+idade = intck ('YEAR', data_nascimento, hoje, 'c');
+FORMAT data_nascimento DDMMYYD10. hoje DDMMYYD10. ;
+PROC PRINT data=cad_cli_idade;RUN;
+
+*Podemos testar os dois tipos de contagem de tempo, através de um FILTRO, para visualização:
+idade1 = intck ('YEAR', data_nascimento, hoje)
+idade2 = intck ('YEAR', data_nascimento, hoje, 'c')
+if = idade1 ~= (diferente) idade2
+Resultado: Vai aparecer 12 linhas que deu diferença nas idades;
+
+DATA cad_cli_idade;
+set alura.cadastro_cliente_v2;
+data_nascimento = input(nascimento, YYMMDD10.);
+hoje = mdy(12,1,2017);
+idade1 = intck ('YEAR', data_nascimento, hoje);
+idade2 = intck ('YEAR', data_nascimento, hoje, 'c');
+FORMAT data_nascimento DDMMYYD10. hoje DDMMYYD10. ;
+if idade1 ~= idade2;
+PROC PRINT data=cad_cli_idade;RUN;
+
+*Vamos deixar com a contagem contínua e substituir algumas partes para simplificar o código para continuar o estudo;
+DATA cad_cli_idade;
+set alura.cadastro_cliente_v2;
+idade= intck ('YEAR', input(nascimento, YYMMDD10.),mdy(12,1,2017), 'c');
+*Imprime a base;
+PROC PRINT data=cad_cli_idade;RUN;
