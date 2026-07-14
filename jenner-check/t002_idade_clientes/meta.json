@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_idade_clientes",
+  "source_file": "Calculo da idade dos clientes",
+  "source_blob_sha": "4c6f4ee5d855d03f32e04767d3dcef4e598125b1",
+  "source_commit": "a402ce088b66be95d417c0546128bae858459c9d",
+  "notes": "Age computation on char birthdates: input(nascimento, YYMMDD10.), mdy(12,1,2017) fixed reference date, and intck(YEAR,...,continuous) with FORMAT DDMMYYD10. External LIBNAME alura path replaced with a local writable library; 10-row cadastro_cliente_v2 sample (nascimento as YYYY-MM-DD char) supplied via datalines."
+}
