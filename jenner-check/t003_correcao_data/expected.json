@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-07-14T13:49:12Z",
+  "_captured_run_id": "r_95daa9717f2a4ea8bcc024681e2d19bb",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote alura.cadastro_produto_v2 (10 rows, 4 columns).",
+    "NOTE: Wrote teste1 (3 rows, 4 columns).",
+    "NOTE: Read 10 rows from alura.cadastro_produto_v2.",
+    "NOTE: Wrote teste2 (10 rows, 4 columns)."
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

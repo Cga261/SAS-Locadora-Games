@@ -1,0 +1,151 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: alura.cadastro_cliente_v2
+Observations:  10
+Variables:     5
+
+Variables (in alphabetical order):
+
+  #  Variable      Type    Len  Format  Label
+---  ------------  ----  -----  ------  -----
+  1  email         Char     30          
+  2  estado_civil  Char     12          
+  3  nascimento    Char     10          
+  4  nome          Char     20          
+  5  sexo          Char      1          
+
+-------------------------------------------------------------------------------
+
+
+  Obs    nome  sexo  estado_civil  nascimento            email
+-----  ------  ----  ------------  ----------  ---------------
+    1  Ana     F     Solteiro      1991-03-06  ana@play.com
+    2  Bruno   M     Casado        1985-11-20  bruno@play.com
+    3  Carla   F     Casado        1978-01-15  carla@play.com
+    4  Diego   M     Solteiro      2001-07-31  diego@play.com
+    5  Elisa   F     Solteiro      1996-12-25  elisa@play.com
+    6  Felipe  M     Casado        1969-05-02  felipe@play.com
+    7  Gabi    F     Solteiro      1988-10-25  gabi@play.com
+    8  Hugo    M     Solteiro      1993-08-09  hugo@play.com
+    9  Ines    F     Casado        1974-02-28  ines@play.com
+   10  Joao    M     Solteiro      2000-01-01  joao@play.com
+
+  Obs    nome  sexo  estado_civil  nascimento            email  data_nascimento
+-----  ------  ----  ------------  ----------  ---------------  ---------------
+    1  Ana     F     Solteiro      1991-03-06  ana@play.com          1991-03-06
+    2  Bruno   M     Casado        1985-11-20  bruno@play.com        1985-11-20
+    3  Carla   F     Casado        1978-01-15  carla@play.com        1978-01-15
+    4  Diego   M     Solteiro      2001-07-31  diego@play.com        2001-07-31
+    5  Elisa   F     Solteiro      1996-12-25  elisa@play.com        1996-12-25
+    6  Felipe  M     Casado        1969-05-02  felipe@play.com       1969-05-02
+    7  Gabi    F     Solteiro      1988-10-25  gabi@play.com         1988-10-25
+    8  Hugo    M     Solteiro      1993-08-09  hugo@play.com         1993-08-09
+    9  Ines    F     Casado        1974-02-28  ines@play.com         1974-02-28
+   10  Joao    M     Solteiro      2000-01-01  joao@play.com         2000-01-01
+
+  Obs    nome  sexo  estado_civil  nascimento            email  data_nascimento
+-----  ------  ----  ------------  ----------  ---------------  ---------------
+    1  Ana     F     Solteiro      1991-03-06  ana@play.com          06-03-1991
+    2  Bruno   M     Casado        1985-11-20  bruno@play.com        20-11-1985
+    3  Carla   F     Casado        1978-01-15  carla@play.com        15-01-1978
+    4  Diego   M     Solteiro      2001-07-31  diego@play.com        31-07-2001
+    5  Elisa   F     Solteiro      1996-12-25  elisa@play.com        25-12-1996
+    6  Felipe  M     Casado        1969-05-02  felipe@play.com       02-05-1969
+    7  Gabi    F     Solteiro      1988-10-25  gabi@play.com         25-10-1988
+    8  Hugo    M     Solteiro      1993-08-09  hugo@play.com         09-08-1993
+    9  Ines    F     Casado        1974-02-28  ines@play.com         28-02-1974
+   10  Joao    M     Solteiro      2000-01-01  joao@play.com         01-01-2000
+
+  Obs    nome  sexo  estado_civil  nascimento            email  data_nascimento   hoje
+-----  ------  ----  ------------  ----------  ---------------  ---------------  -----
+    1  Ana     F     Solteiro      1991-03-06  ana@play.com          06-03-1991  21915
+    2  Bruno   M     Casado        1985-11-20  bruno@play.com        20-11-1985  21915
+    3  Carla   F     Casado        1978-01-15  carla@play.com        15-01-1978  21915
+    4  Diego   M     Solteiro      2001-07-31  diego@play.com        31-07-2001  21915
+    5  Elisa   F     Solteiro      1996-12-25  elisa@play.com        25-12-1996  21915
+    6  Felipe  M     Casado        1969-05-02  felipe@play.com       02-05-1969  21915
+    7  Gabi    F     Solteiro      1988-10-25  gabi@play.com         25-10-1988  21915
+    8  Hugo    M     Solteiro      1993-08-09  hugo@play.com         09-08-1993  21915
+    9  Ines    F     Casado        1974-02-28  ines@play.com         28-02-1974  21915
+   10  Joao    M     Solteiro      2000-01-01  joao@play.com         01-01-2000  21915
+
+  Obs    nome  sexo  estado_civil  nascimento            email  data_nascimento        hoje
+-----  ------  ----  ------------  ----------  ---------------  ---------------  ----------
+    1  Ana     F     Solteiro      1991-03-06  ana@play.com          06-03-1991  01-12-2017
+    2  Bruno   M     Casado        1985-11-20  bruno@play.com        20-11-1985  01-12-2017
+    3  Carla   F     Casado        1978-01-15  carla@play.com        15-01-1978  01-12-2017
+    4  Diego   M     Solteiro      2001-07-31  diego@play.com        31-07-2001  01-12-2017
+    5  Elisa   F     Solteiro      1996-12-25  elisa@play.com        25-12-1996  01-12-2017
+    6  Felipe  M     Casado        1969-05-02  felipe@play.com       02-05-1969  01-12-2017
+    7  Gabi    F     Solteiro      1988-10-25  gabi@play.com         25-10-1988  01-12-2017
+    8  Hugo    M     Solteiro      1993-08-09  hugo@play.com         09-08-1993  01-12-2017
+    9  Ines    F     Casado        1974-02-28  ines@play.com         28-02-1974  01-12-2017
+   10  Joao    M     Solteiro      2000-01-01  joao@play.com         01-01-2000  01-12-2017
+
+  Obs    nome  sexo  estado_civil  nascimento            email  data_nascimento        hoje  idade
+-----  ------  ----  ------------  ----------  ---------------  ---------------  ----------  -----
+    1  Ana     F     Solteiro      1991-03-06  ana@play.com          06-03-1991  01-12-2017     26
+    2  Bruno   M     Casado        1985-11-20  bruno@play.com        20-11-1985  01-12-2017     32
+    3  Carla   F     Casado        1978-01-15  carla@play.com        15-01-1978  01-12-2017     39
+    4  Diego   M     Solteiro      2001-07-31  diego@play.com        31-07-2001  01-12-2017     16
+    5  Elisa   F     Solteiro      1996-12-25  elisa@play.com        25-12-1996  01-12-2017     20
+    6  Felipe  M     Casado        1969-05-02  felipe@play.com       02-05-1969  01-12-2017     48
+    7  Gabi    F     Solteiro      1988-10-25  gabi@play.com         25-10-1988  01-12-2017     29
+    8  Hugo    M     Solteiro      1993-08-09  hugo@play.com         09-08-1993  01-12-2017     24
+    9  Ines    F     Casado        1974-02-28  ines@play.com         28-02-1974  01-12-2017     43
+   10  Joao    M     Solteiro      2000-01-01  joao@play.com         01-01-2000  01-12-2017     17
+
+  Obs    nome  sexo  estado_civil  nascimento            email  data_nascimento        hoje  idade
+-----  ------  ----  ------------  ----------  ---------------  ---------------  ----------  -----
+    1  Ana     F     Solteiro      1991-03-06  ana@play.com          06-03-1991  01-12-2017     26
+    2  Bruno   M     Casado        1985-11-20  bruno@play.com        20-11-1985  01-12-2017     32
+    3  Carla   F     Casado        1978-01-15  carla@play.com        15-01-1978  01-12-2017     39
+    4  Diego   M     Solteiro      2001-07-31  diego@play.com        31-07-2001  01-12-2017     16
+    5  Elisa   F     Solteiro      1996-12-25  elisa@play.com        25-12-1996  01-12-2017     21
+    6  Felipe  M     Casado        1969-05-02  felipe@play.com       02-05-1969  01-12-2017     48
+    7  Gabi    F     Solteiro      1988-10-25  gabi@play.com         25-10-1988  01-12-2017     29
+    8  Hugo    M     Solteiro      1993-08-09  hugo@play.com         09-08-1993  01-12-2017     24
+    9  Ines    F     Casado        1974-02-28  ines@play.com         28-02-1974  01-12-2017     43
+   10  Joao    M     Solteiro      2000-01-01  joao@play.com         01-01-2000  01-12-2017     17
+
+  Obs    nome  sexo  estado_civil  nascimento            email  data_nascimento        hoje  idade
+-----  ------  ----  ------------  ----------  ---------------  ---------------  ----------  -----
+    1  Ana     F     Solteiro      1991-03-06  ana@play.com          06-03-1991  01-12-2017     26
+    2  Bruno   M     Casado        1985-11-20  bruno@play.com        20-11-1985  01-12-2017     32
+    3  Carla   F     Casado        1978-01-15  carla@play.com        15-01-1978  01-12-2017     39
+    4  Diego   M     Solteiro      2001-07-31  diego@play.com        31-07-2001  01-12-2017     16
+    5  Elisa   F     Solteiro      1996-12-25  elisa@play.com        25-12-1996  01-12-2017     21
+    6  Felipe  M     Casado        1969-05-02  felipe@play.com       02-05-1969  01-12-2017     48
+    7  Gabi    F     Solteiro      1988-10-25  gabi@play.com         25-10-1988  01-12-2017     29
+    8  Hugo    M     Solteiro      1993-08-09  hugo@play.com         09-08-1993  01-12-2017     24
+    9  Ines    F     Casado        1974-02-28  ines@play.com         28-02-1974  01-12-2017     43
+   10  Joao    M     Solteiro      2000-01-01  joao@play.com         01-01-2000  01-12-2017     17
+
+  Obs    nome  sexo  estado_civil  nascimento            email  data_nascimento        hoje  idade
+-----  ------  ----  ------------  ----------  ---------------  ---------------  ----------  -----
+    1  Ana     F     Solteiro      1991-03-06  ana@play.com          06-03-1991  01-12-2017     26
+    2  Bruno   M     Casado        1985-11-20  bruno@play.com        20-11-1985  01-12-2017     32
+    3  Carla   F     Casado        1978-01-15  carla@play.com        15-01-1978  01-12-2017     39
+    4  Diego   M     Solteiro      2001-07-31  diego@play.com        31-07-2001  01-12-2017     16
+    5  Elisa   F     Solteiro      1996-12-25  elisa@play.com        25-12-1996  01-12-2017     21
+    6  Felipe  M     Casado        1969-05-02  felipe@play.com       02-05-1969  01-12-2017     48
+    7  Gabi    F     Solteiro      1988-10-25  gabi@play.com         25-10-1988  01-12-2017     29
+    8  Hugo    M     Solteiro      1993-08-09  hugo@play.com         09-08-1993  01-12-2017     24
+    9  Ines    F     Casado        1974-02-28  ines@play.com         28-02-1974  01-12-2017     43
+   10  Joao    M     Solteiro      2000-01-01  joao@play.com         01-01-2000  01-12-2017     17
+
+  Obs    nome  sexo  estado_civil  nascimento            email  idade
+-----  ------  ----  ------------  ----------  ---------------  -----
+    1  Ana     F     Solteiro      1991-03-06  ana@play.com        26
+    2  Bruno   M     Casado        1985-11-20  bruno@play.com      32
+    3  Carla   F     Casado        1978-01-15  carla@play.com      39
+    4  Diego   M     Solteiro      2001-07-31  diego@play.com      16
+    5  Elisa   F     Solteiro      1996-12-25  elisa@play.com      21
+    6  Felipe  M     Casado        1969-05-02  felipe@play.com     48
+    7  Gabi    F     Solteiro      1988-10-25  gabi@play.com       29
+    8  Hugo    M     Solteiro      1993-08-09  hugo@play.com       24
+    9  Ines    F     Casado        1974-02-28  ines@play.com       43
+   10  Joao    M     Solteiro      2000-01-01  joao@play.com       17
+

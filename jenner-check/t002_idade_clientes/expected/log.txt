@@ -1,0 +1,119 @@
+NOTE: Jenner v1.5.30 (build v1.5.30+unknown.20260714T061458Z.x86_64-unknown-linux-gnu)
+
+NOTE: Option OBS changed to 100.
+NOTE: Library ALURA assigned path=..
+NOTE: DATA alura.cadastro_cliente_v2
+
+NOTE: Processing inline DATALINES (10 lines)
+
+NOTE: Read 10 rows from DATALINES.
+NOTE: Wrote alura.cadastro_cliente_v2 (10 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: Library ALURA assigned path=..
+NOTE: PROC CONTENTS data=alura.cadastro_cliente_v2
+
+NOTE: PROC CONTENTS completed: 10 observations, 5 variables
+NOTE: PROC PRINT data=alura.cadastro_cliente_v2
+
+NOTE: PROC PRINT completed: 10 observations printed, 5 variables
+NOTE: DATA cad_cli_idade
+
+
+NOTE: Read 10 rows from alura.cadastro_cliente_v2.
+NOTE: Wrote cad_cli_idade (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=cad_cli_idade
+
+NOTE: PROC PRINT completed: 10 observations printed, 6 variables
+NOTE: DATA cad_cli_idade
+
+
+NOTE: Read 10 rows from alura.cadastro_cliente_v2.
+NOTE: Wrote cad_cli_idade (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=cad_cli_idade
+
+NOTE: PROC PRINT completed: 10 observations printed, 6 variables
+NOTE: DATA cad_cli_idade
+
+
+NOTE: Read 10 rows from alura.cadastro_cliente_v2.
+NOTE: Wrote cad_cli_idade (10 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=cad_cli_idade
+
+NOTE: PROC PRINT completed: 10 observations printed, 7 variables
+NOTE: DATA cad_cli_idade
+
+
+NOTE: Read 10 rows from alura.cadastro_cliente_v2.
+NOTE: Wrote cad_cli_idade (10 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=cad_cli_idade
+
+NOTE: PROC PRINT completed: 10 observations printed, 7 variables
+NOTE: DATA cad_cli_idade
+
+
+NOTE: Read 10 rows from alura.cadastro_cliente_v2.
+NOTE: Wrote cad_cli_idade (10 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=cad_cli_idade
+
+NOTE: PROC PRINT completed: 10 observations printed, 8 variables
+NOTE: DATA cad_cli_idade
+
+
+NOTE: Read 10 rows from alura.cadastro_cliente_v2.
+NOTE: Wrote cad_cli_idade (10 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=cad_cli_idade
+
+NOTE: PROC PRINT completed: 10 observations printed, 8 variables
+NOTE: DATA cad_cli_idade
+
+
+NOTE: Read 10 rows from alura.cadastro_cliente_v2.
+NOTE: Wrote cad_cli_idade (10 rows, 8 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=cad_cli_idade
+
+NOTE: PROC PRINT completed: 10 observations printed, 8 variables
+NOTE: DATA cad_cli_idade
+
+
+NOTE: Read 10 rows from alura.cadastro_cliente_v2.
+NOTE: Wrote cad_cli_idade (0 rows, 9 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=cad_cli_idade
+
+NOTE: PROC PRINT completed: 10 observations printed, 8 variables
+NOTE: DATA cad_cli_idade
+
+
+NOTE: Read 10 rows from alura.cadastro_cliente_v2.
+NOTE: Wrote cad_cli_idade (10 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=cad_cli_idade
+
+NOTE: PROC PRINT completed: 10 observations printed, 6 variables

@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_analise_produto",
+  "source_file": "Analise base cadastro produto.sas",
+  "source_blob_sha": "be8eee13c12b936e5e3e2278421d721ed0dbc9c3",
+  "source_commit": "a402ce088b66be95d417c0546128bae858459c9d",
+  "notes": "PROC FREQ (nlevels, one-way + cross tabulations with nocol/norow/nofreq/list), PROC CONTENTS/PRINT/DATASETS, and a DATA step deriving lancamento/antigo flags then a renamed/labelled v2 dataset. External LIBNAME alura path replaced with a local writable library; 12-row cadastro_produto sample supplied via datalines."
+}

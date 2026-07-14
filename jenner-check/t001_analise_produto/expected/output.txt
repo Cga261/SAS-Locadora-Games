@@ -1,0 +1,336 @@
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: alura.cadastro_produto
+Observations:  12
+Variables:     4
+
+Variables (in alphabetical order):
+
+  #  Variable    Type    Len  Format  Label
+---  ----------  ----  -----  ------  -----
+  1  data         Num      8          
+  2  genero      Char     12          
+  3  nome        Char     20          
+  4  plataforma  Char     12          
+
+-------------------------------------------------------------------------------
+
+
+  Obs            nome    genero  plataforma    data
+-----  --------------  --------  ----------  ------
+    1  Soccer          Esporte   PS4         201709
+    2  Forgotten_Echo  Aventura  Xbox             .
+    3  Fireshock       Acao      PC          201706
+    4  Speed_Rivals    Corrida   PS4         201503
+    5  Galaxy_Quest    Aventura  PC          201812
+    6  Kart_Mania      Corrida   Switch      201406
+    7  Dungeon_Depths  RPG       PC          201311
+    8  Ocean_Blitz     Esporte   Xbox        201605
+    9  Mystic_Realm    RPG       PS4         201902
+   10  Pixel_Punch     Luta      Switch      201401
+   11  Star_Voyager    Aventura  PC          201607
+   12  Cyber_Strike    Acao      Xbox        201310
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+genero                        6
+plataforma                    4
+nome                         12
+
+
+                                      Cumulative    Cumulative
+genero      Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------
+Acao                2     16.67            2        16.67
+Aventura            3     25.00            5        41.67
+Corrida             2     16.67            7        58.33
+Esporte             2     16.67            9        75.00
+Luta                1      8.33           10        83.33
+RPG                 2     16.67           12       100.00
+
+                                        Cumulative    Cumulative
+plataforma    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+PC                    4     33.33            4        33.33
+PS4                   3     25.00            7        58.33
+Switch                2     16.67            9        75.00
+Xbox                  3     25.00           12       100.00
+
+                                            Cumulative    Cumulative
+nome              Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+Cyber_Strike              1      8.33            1         8.33
+Dungeon_Depths            1      8.33            2        16.67
+Fireshock                 1      8.33            3        25.00
+Forgotten_Echo            1      8.33            4        33.33
+Galaxy_Quest              1      8.33            5        41.67
+Kart_Mania                1      8.33            6        50.00
+Mystic_Realm              1      8.33            7        58.33
+Ocean_Blitz               1      8.33            8        66.67
+Pixel_Punch               1      8.33            9        75.00
+Soccer                    1      8.33           10        83.33
+Speed_Rivals              1      8.33           11        91.67
+Star_Voyager              1      8.33           12       100.00
+
+          nome    genero  plataforma    data  lancamento  antigo
+--------------  --------  ----------  ------  ----------  ------
+Soccer          Esporte   PS4         201709           1       0
+Forgotten_Echo  Aventura  Xbox             .           0       1
+Fireshock       Acao      PC          201706           1       0
+Speed_Rivals    Corrida   PS4         201503           0       0
+Galaxy_Quest    Aventura  PC          201812           1       0
+Kart_Mania      Corrida   Switch      201406           0       0
+Dungeon_Depths  RPG       PC          201311           0       1
+Ocean_Blitz     Esporte   Xbox        201605           0       0
+Mystic_Realm    RPG       PS4         201902           1       0
+Pixel_Punch     Luta      Switch      201401           0       0
+Star_Voyager    Aventura  PC          201607           1       0
+Cyber_Strike    Acao      Xbox        201310           0       1
+
+                                                   The FREQ Procedure
+
+                                        Cumulative    Cumulative
+lancamento    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+0                     7     58.33            7        58.33
+1                     5     41.67           12       100.00
+
+                                        Cumulative    Cumulative
+lancamento    Frequency    Percent     Frequency      Percent
+-------------------------------------------------------------------
+0                     7     58.33            7        58.33
+1                     5     41.67           12       100.00
+
+                                    Cumulative    Cumulative
+antigo    Frequency    Percent     Frequency      Percent
+---------------------------------------------------------------
+0                 9     75.00            9        75.00
+1                 3     25.00           12       100.00
+                                                   The FREQ Procedure
+
+Table of genero by lancamento
+
+genero   |         0 |         1 |      Total
+---------+-----------+-----------+-----------
+Acao     |      8.33 |      8.33 |      16.67
+---------+-----------+-----------+-----------
+Aventura |      8.33 |     16.67 |      25.00
+---------+-----------+-----------+-----------
+Corrida  |     16.67 |      0.00 |      16.67
+---------+-----------+-----------+-----------
+Esporte  |      8.33 |      8.33 |      16.67
+---------+-----------+-----------+-----------
+Luta     |      8.33 |      0.00 |       8.33
+---------+-----------+-----------+-----------
+RPG      |      8.33 |      8.33 |      16.67
+---------+-----------+-----------+-----------
+Total    |         7 |         5 |         12
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+nome                         12
+genero                        6
+plataforma                    4
+
+
+                                            Cumulative    Cumulative
+nome              Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+Cyber_Strike              1      8.33            1         8.33
+Dungeon_Depths            1      8.33            2        16.67
+Fireshock                 1      8.33            3        25.00
+Forgotten_Echo            1      8.33            4        33.33
+Galaxy_Quest              1      8.33            5        41.67
+Kart_Mania                1      8.33            6        50.00
+Mystic_Realm              1      8.33            7        58.33
+Ocean_Blitz               1      8.33            8        66.67
+Pixel_Punch               1      8.33            9        75.00
+Soccer                    1      8.33           10        83.33
+Speed_Rivals              1      8.33           11        91.67
+Star_Voyager              1      8.33           12       100.00
+
+Table of genero by plataforma
+
+genero   |        PC |       PS4 |    Switch |      Xbox |      Total
+---------+-----------+-----------+-----------+-----------+-----------
+Acao     |         1 |         0 |         0 |         1 |          2
+         |      8.33 |      0.00 |      0.00 |      8.33 |      16.67
+         |     50.00 |      0.00 |      0.00 |     50.00 |     100.00
+         |     25.00 |      0.00 |      0.00 |     33.33 |      16.67
+---------+-----------+-----------+-----------+-----------+-----------
+Aventura |         2 |         0 |         0 |         1 |          3
+         |     16.67 |      0.00 |      0.00 |      8.33 |      25.00
+         |     66.67 |      0.00 |      0.00 |     33.33 |     100.00
+         |     50.00 |      0.00 |      0.00 |     33.33 |      25.00
+---------+-----------+-----------+-----------+-----------+-----------
+Corrida  |         0 |         1 |         1 |         0 |          2
+         |      0.00 |      8.33 |      8.33 |      0.00 |      16.67
+         |      0.00 |     50.00 |     50.00 |      0.00 |     100.00
+         |      0.00 |     33.33 |     50.00 |      0.00 |      16.67
+---------+-----------+-----------+-----------+-----------+-----------
+Esporte  |         0 |         1 |         0 |         1 |          2
+         |      0.00 |      8.33 |      0.00 |      8.33 |      16.67
+         |      0.00 |     50.00 |      0.00 |     50.00 |     100.00
+         |      0.00 |     33.33 |      0.00 |     33.33 |      16.67
+---------+-----------+-----------+-----------+-----------+-----------
+Luta     |         0 |         0 |         1 |         0 |          1
+         |      0.00 |      0.00 |      8.33 |      0.00 |       8.33
+         |      0.00 |      0.00 |    100.00 |      0.00 |     100.00
+         |      0.00 |      0.00 |     50.00 |      0.00 |       8.33
+---------+-----------+-----------+-----------+-----------+-----------
+RPG      |         1 |         1 |         0 |         0 |          2
+         |      8.33 |      8.33 |      0.00 |      0.00 |      16.67
+         |     50.00 |     50.00 |      0.00 |      0.00 |     100.00
+         |     25.00 |     33.33 |      0.00 |      0.00 |      16.67
+---------+-----------+-----------+-----------+-----------+-----------
+Total    |         4 |         3 |         2 |         3 |         12
+
+                                                   The FREQ Procedure
+
+Table of plataforma by genero
+
+plataforma |      Acao |  Aventura |   Corrida |   Esporte |      Luta |       RPG |      Total
+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+-----------+-----------+-----------+-----------+-----------+-----------+-----------+-----------
+Total      |         2 |         3 |         2 |         2 |         1 |         2 |         12
+
+                                                   The FREQ Procedure
+
+Number of Variable Levels
+
+Variable                 Levels
+--------------------------------
+nome                         12
+genero                        6
+
+
+                                            Cumulative    Cumulative
+nome              Frequency    Percent     Frequency      Percent
+-----------------------------------------------------------------------
+Cyber_Strike              1      8.33            1         8.33
+Dungeon_Depths            1      8.33            2        16.67
+Fireshock                 1      8.33            3        25.00
+Forgotten_Echo            1      8.33            4        33.33
+Galaxy_Quest              1      8.33            5        41.67
+Kart_Mania                1      8.33            6        50.00
+Mystic_Realm              1      8.33            7        58.33
+Ocean_Blitz               1      8.33            8        66.67
+Pixel_Punch               1      8.33            9        75.00
+Soccer                    1      8.33           10        83.33
+Speed_Rivals              1      8.33           11        91.67
+Star_Voyager              1      8.33           12       100.00
+
+Table of nome by genero
+
+nome              genero      Frequency    Percent    Cumulative    Cumulative
+                                                       Frequency       Percent
+----------------------------------------------------------------------
+Cyber_Strike      Acao                1      8.33             1         8.33
+Cyber_Strike      Aventura            0      0.00             1         8.33
+Cyber_Strike      Corrida             0      0.00             1         8.33
+Cyber_Strike      Esporte             0      0.00             1         8.33
+Cyber_Strike      Luta                0      0.00             1         8.33
+Cyber_Strike      RPG                 0      0.00             1         8.33
+Dungeon_Depths    Acao                0      0.00             1         8.33
+Dungeon_Depths    Aventura            0      0.00             1         8.33
+Dungeon_Depths    Corrida             0      0.00             1         8.33
+Dungeon_Depths    Esporte             0      0.00             1         8.33
+Dungeon_Depths    Luta                0      0.00             1         8.33
+Dungeon_Depths    RPG                 1      8.33             2        16.67
+Fireshock         Acao                1      8.33             3        25.00
+Fireshock         Aventura            0      0.00             3        25.00
+Fireshock         Corrida             0      0.00             3        25.00
+Fireshock         Esporte             0      0.00             3        25.00
+Fireshock         Luta                0      0.00             3        25.00
+Fireshock         RPG                 0      0.00             3        25.00
+Forgotten_Echo    Acao                0      0.00             3        25.00
+Forgotten_Echo    Aventura            1      8.33             4        33.33
+Forgotten_Echo    Corrida             0      0.00             4        33.33
+Forgotten_Echo    Esporte             0      0.00             4        33.33
+Forgotten_Echo    Luta                0      0.00             4        33.33
+Forgotten_Echo    RPG                 0      0.00             4        33.33
+Galaxy_Quest      Acao                0      0.00             4        33.33
+Galaxy_Quest      Aventura            1      8.33             5        41.67
+Galaxy_Quest      Corrida             0      0.00             5        41.67
+Galaxy_Quest      Esporte             0      0.00             5        41.67
+Galaxy_Quest      Luta                0      0.00             5        41.67
+Galaxy_Quest      RPG                 0      0.00             5        41.67
+Kart_Mania        Acao                0      0.00             5        41.67
+Kart_Mania        Aventura            0      0.00             5        41.67
+Kart_Mania        Corrida             1      8.33             6        50.00
+Kart_Mania        Esporte             0      0.00             6        50.00
+Kart_Mania        Luta                0      0.00             6        50.00
+Kart_Mania        RPG                 0      0.00             6        50.00
+Mystic_Realm      Acao                0      0.00             6        50.00
+Mystic_Realm      Aventura            0      0.00             6        50.00
+Mystic_Realm      Corrida             0      0.00             6        50.00
+Mystic_Realm      Esporte             0      0.00             6        50.00
+Mystic_Realm      Luta                0      0.00             6        50.00
+Mystic_Realm      RPG                 1      8.33             7        58.33
+Ocean_Blitz       Acao                0      0.00             7        58.33
+Ocean_Blitz       Aventura            0      0.00             7        58.33
+Ocean_Blitz       Corrida             0      0.00             7        58.33
+Ocean_Blitz       Esporte             1      8.33             8        66.67
+Ocean_Blitz       Luta                0      0.00             8        66.67
+Ocean_Blitz       RPG                 0      0.00             8        66.67
+Pixel_Punch       Acao                0      0.00             8        66.67
+Pixel_Punch       Aventura            0      0.00             8        66.67
+Pixel_Punch       Corrida             0      0.00             8        66.67
+Pixel_Punch       Esporte             0      0.00             8        66.67
+Pixel_Punch       Luta                1      8.33             9        75.00
+Pixel_Punch       RPG                 0      0.00             9        75.00
+Soccer            Acao                0      0.00             9        75.00
+Soccer            Aventura            0      0.00             9        75.00
+Soccer            Corrida             0      0.00             9        75.00
+Soccer            Esporte             1      8.33            10        83.33
+Soccer            Luta                0      0.00            10        83.33
+Soccer            RPG                 0      0.00            10        83.33
+Speed_Rivals      Acao                0      0.00            10        83.33
+Speed_Rivals      Aventura            0      0.00            10        83.33
+Speed_Rivals      Corrida             1      8.33            11        91.67
+Speed_Rivals      Esporte             0      0.00            11        91.67
+Speed_Rivals      Luta                0      0.00            11        91.67
+Speed_Rivals      RPG                 0      0.00            11        91.67
+Star_Voyager      Acao                0      0.00            11        91.67
+Star_Voyager      Aventura            1      8.33            12       100.00
+Star_Voyager      Corrida             0      0.00            12       100.00
+Star_Voyager      Esporte             0      0.00            12       100.00
+Star_Voyager      Luta                0      0.00            12       100.00
+Star_Voyager      RPG                 0      0.00            12       100.00
+
+Total Frequency = 12
+
+
+PROC CONTENTS
+-------------------------------------------------------------------------------
+
+Data Set Name: alura.cadastro_produto_v2
+Observations:  12
+Variables:     6
+
+Variables (in alphabetical order):
+
+  #  Variable         Type    Len  Format  Label
+---  ---------------  ----  -----  ------  ----------------------------------------
+  1  antigo            Num      8          
+  2  data              Num      8          
+  3  flag_lancamento   Num      8          Marca 1 para jogos que são lançcamento e 0 para antigos
+  4  genero           Char     12          Gênero
+  5  nome             Char     20          
+  6  plataforma       Char     12          
+
+-------------------------------------------------------------------------------
+

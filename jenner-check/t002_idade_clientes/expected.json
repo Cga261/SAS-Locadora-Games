@@ -1,0 +1,20 @@
+{
+  "_captured_at": "2026-07-14T13:49:12Z",
+  "_captured_run_id": "r_735a0e09671d4ad889af497cd112a00a",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Wrote alura.cadastro_cliente_v2 (10 rows, 5 columns).",
+    "NOTE: Read 10 rows from alura.cadastro_cliente_v2.",
+    "NOTE: Wrote cad_cli_idade (10 rows, 8 columns).",
+    "NOTE: PROC PRINT completed: 10 observations printed, 8 variables"
+  ],
+  "log_does_not_contain": [
+    "ERROR:",
+    "[JENNER-ERROR"
+  ],
+  "diagnostics": {
+    "parse_warnings": [],
+    "runtime_warnings": []
+  }
+}

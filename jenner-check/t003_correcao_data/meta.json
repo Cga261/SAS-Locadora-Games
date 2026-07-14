@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_correcao_data",
+  "source_file": "Correcao da variável data.sas",
+  "source_blob_sha": "142d5ebf8819a80f1461a6994d061e277b87e476",
+  "source_commit": "a402ce088b66be95d417c0546128bae858459c9d",
+  "notes": "Missing-value handling on the date column: WHERE and WHERE-in filters, PROC FREQ crosstabs with /list missing, and imputation via chained IF/THEN/ELSE inside IF data=. DO, plus a SELECT/WHEN block. External LIBNAME alura path replaced with a local writable library; 10-row cadastro_produto_v2 sample with missing data values supplied via datalines."
+}
